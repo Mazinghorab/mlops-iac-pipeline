@@ -1,0 +1,4 @@
+[core]
+    remote = remotee
+['remote "remotee"']
+    url = /tmp/dvcstore
