@@ -4,9 +4,9 @@ on:
       - main
 
 jobs:
-  Check-the-code:
+  Checkout-the-code:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout the code
-        run: actions/checkout@v6.1.0
+        uses: actions/checkout@v6.1.0
   
